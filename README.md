@@ -6,7 +6,6 @@ M.Tech CSE (VIT Vellore). I build LLM-powered applications and agentic AI workfl
 ### 🔭 What I'm working on
 - Building RAG pipelines and AI agents with LangChain and LangGraph
 - Designing multi-step, tool-using agentic workflows
-- Exploring computer vision and applied ML
 
 ### 🛠️ Tech Stack
 **AI/ML:** Python · LLMs · LangChain · LangGraph · RAG · NumPy · Pandas · Matplotlib · Seaborn
